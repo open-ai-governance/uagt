@@ -1,0 +1,76 @@
+{
+  "captured_at_utc": "2026-12-02T01:04:22Z",
+  "repo": "open-ai-governance/uagt",
+  "signals": [
+    {
+      "signal": "stars",
+      "value": 1,
+      "source": "GitHub REST API",
+      "endpoint": "/repos/open-ai-governance/uagt",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    },
+    {
+      "signal": "forks",
+      "value": 1,
+      "source": "GitHub REST API",
+      "endpoint": "/repos/open-ai-governance/uagt",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    },
+    {
+      "signal": "watchers",
+      "value": 1,
+      "source": "GitHub REST API",
+      "endpoint": "/repos/open-ai-governance/uagt",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    },
+    {
+      "signal": "network",
+      "value": 1,
+      "source": "GitHub REST API",
+      "endpoint": "/repos/open-ai-governance/uagt",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    },
+    {
+      "signal": "open_issues",
+      "value": 3,
+      "source": "GitHub REST API",
+      "endpoint": "/repos/open-ai-governance/uagt",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    },
+    {
+      "signal": "release_downloads",
+      "value": 18,
+      "source": "GitHub Releases API",
+      "endpoint": "/repos/open-ai-governance/uagt/releases",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    },
+    {
+      "signal": "zenodo_views",
+      "value": 106,
+      "source": "Zenodo stats",
+      "endpoint": "https://zenodo.org/api/records/20823079",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    },
+    {
+      "signal": "zenodo_unique_views",
+      "value": 103,
+      "source": "Zenodo stats",
+      "endpoint": "https://zenodo.org/api/records/20823079",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    },
+    {
+      "signal": "zenodo_downloads",
+      "value": 14,
+      "source": "Zenodo stats",
+      "endpoint": "https://zenodo.org/api/records/20823079",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    },
+    {
+      "signal": "zenodo_unique_downloads",
+      "value": 14,
+      "source": "Zenodo stats",
+      "endpoint": "https://zenodo.org/api/records/20823079",
+      "timestamp_utc": "2026-12-02T01:04:22Z"
+    }
+  ]
+}

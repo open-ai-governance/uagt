@@ -100,3 +100,13 @@ timestamp_utc,repo,signal,value,source
 2026-11-15T13:22:59Z,open-ai-governance/uagt,zenodo_unique_views,90,Zenodo stats
 2026-11-15T13:22:59Z,open-ai-governance/uagt,zenodo_downloads,9,Zenodo stats
 2026-11-15T13:22:59Z,open-ai-governance/uagt,zenodo_unique_downloads,9,Zenodo stats
+2026-12-02T01:04:22Z,open-ai-governance/uagt,stars,1,GitHub REST API
+2026-12-02T01:04:22Z,open-ai-governance/uagt,forks,1,GitHub REST API
+2026-12-02T01:04:22Z,open-ai-governance/uagt,watchers,1,GitHub REST API
+2026-12-02T01:04:22Z,open-ai-governance/uagt,network,1,GitHub REST API
+2026-12-02T01:04:22Z,open-ai-governance/uagt,open_issues,3,GitHub REST API
+2026-12-02T01:04:22Z,open-ai-governance/uagt,release_downloads,18,GitHub Releases API
+2026-12-02T01:04:22Z,open-ai-governance/uagt,zenodo_views,106,Zenodo stats
+2026-12-02T01:04:22Z,open-ai-governance/uagt,zenodo_unique_views,103,Zenodo stats
+2026-12-02T01:04:22Z,open-ai-governance/uagt,zenodo_downloads,14,Zenodo stats
+2026-12-02T01:04:22Z,open-ai-governance/uagt,zenodo_unique_downloads,14,Zenodo stats
