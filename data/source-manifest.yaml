@@ -150,26 +150,28 @@ frameworks:
           1704(4) and 1705(3) rules on or before 1 Jan 2027.
         tracked: true
         notes: >
-          Listed, not mapped. Mappings reflect the statute only; pin once the rules are adopted,
-          with a changelog entry. Authority per the notice: C.R.S. 6-1-108(1) and 6-1-1707 (as
-          enacted by SB24-205), and 6-1-1704(4), 6-1-1705(3) and 6-1-1706(5) (as amended by
-          SB26-189). Source: https://coag.gov/ai/. The rules also implement HB26-1263 (Chatbot
-          Safety Act), which is not part of this framework. X.AI LLC v. Weiser, No.
-          1:26-cv-01515-DDD-CYC (D. Colo.), ECF 24, minute order of 27 Apr 2026, entered by a
-          Magistrate Judge on a joint stipulated motion to stay (ECF 22); it is not an
-          injunction. Para 1: the defendant shall not initiate enforcement, including an
-          investigation, for violations of SB24-205 (or legislation replacing or amending it
-          enacted this legislative session) that occurred or may occur on or before 14 days
-          after the court rules on xAI's forthcoming preliminary-injunction motion. Para 2: that
-          motion is due within 28 days after final adoption of the rules. Para 3: case deadlines
-          are stayed. The order does not name SB26-189; para 1 refers to legislation replacing or
-          amending SB24-205 enacted this legislative session, and whether it reaches SB26-189 is
-          unresolved. No ruling on that motion appears on the CourtListener docket as fetched
-          18 Nov 2026. Mappings to re-check on adoption of the rules: MC-D1-02, MC-D3-04,
-          MC-D4-01, MC-D5-01, MC-D5-02, MC-D8-01, MC-D8-02, MC-D8-03 (drafts differ; cite the
-          interim draft of 6 Oct 2026, e.g. Rule 4.2 (titled Midstream Developers on 11 Aug,
-          retitled in the interim draft), Rule 4.3 Third-Party ADMT, Rule 5 Covered ADMT
-          Developer Obligations).
+          Listed, not mapped. Mappings reflect the statute only; pin once the rules are
+          adopted, with a changelog entry. Authority per the notice: C.R.S. 6-1-108(1) and
+          6-1-1707 (as enacted by SB24-205), and 6-1-1704(4), 6-1-1705(3) and 6-1-1706(5)
+          (as amended by SB26-189). Source: https://coag.gov/ai/. The rules also implement
+          HB26-1263 (Chatbot Safety Act), which is not part of this framework. X.AI LLC v.
+          Weiser, No. 1:26-cv-01515-DDD-CYC (D. Colo.), ECF 24, minute order of 27 Apr 2026,
+          entered by a Magistrate Judge on the parties' joint stipulated motion to stay (ECF
+          22); it is a stay and does not purport to be a preliminary injunction. Para 1: the
+          defendant shall not initiate enforcement, including an investigation, for
+          violations of SB24-205 (or legislation replacing or amending it enacted this
+          legislative session) that occurred or may occur on or before 14 days after the
+          court rules on xAI's forthcoming preliminary-injunction motion. Para 2: that
+          motion is due within 28 days after final adoption of the rules. Para 3: case
+          deadlines are stayed. The order does not name SB26-189; para 1 refers to
+          legislation replacing or amending SB24-205 enacted this legislative session, and
+          whether it reaches SB26-189 is unresolved. No ruling on that motion appears on the
+          CourtListener docket as fetched 18 Nov 2026. Mappings to re-check on adoption of
+          the rules: MC-D1-02, MC-D3-04, MC-D4-01, MC-D5-01, MC-D5-02, MC-D8-01, MC-D8-02,
+          MC-D8-03, and MC-D3-01 and MC-D7-01 (interim Rules 5.2.C and 5.2.D) (drafts
+          differ; cite the interim draft of 6 Oct 2026, e.g. Rule 4.2 (titled Midstream
+          Developers on 11 Aug, retitled in the interim draft), Rule 4.3 Third-Party ADMT,
+          Rule 5 Covered ADMT Developer Obligations).
     notes: >
       Referenced by C.R.S. section, e.g. C.R.S. 6-1-1704(3). SB26-189 section 1 repealed and
       reenacted part 17, which SB24-205 had created, so the same section numbers carry different
