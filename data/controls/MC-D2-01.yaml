@@ -100,5 +100,12 @@ mappings:
       deployers had to implement a risk management policy and program (former 6-1-1703(2))
       and developers and deployers owed a duty of reasonable care against algorithmic
       discrimination (former 6-1-1702(1), 6-1-1703(1)). SB26-189 keeps neither; developers
-      only disclose known limitations and risks to deployers (6-1-1702(1)(c)).
+      only disclose known limitations and risks to deployers (6-1-1702(1)(c)). Separately,
+      the Colorado Privacy Act requires a controller in its scope to conduct and document a
+      data protection assessment, weighing risks against safeguards, before processing that
+      presents a heightened risk of harm, including profiling with a reasonably foreseeable
+      risk of unfair or deceptive treatment of, or unlawful disparate impact on, consumers
+      (6-1-1309), and gives consumers a right to opt out of profiling in furtherance of
+      decisions with legal or similarly significant effects (6-1-1306(1)(a)(I)(C)) (outside
+      part 17; not mapped).
     reviewer: "PENDING REVIEW"
