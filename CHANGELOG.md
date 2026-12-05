@@ -30,8 +30,8 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
   Interim Measures for the Management of Anthropomorphic AI Interactive Services and the AI
   ethics review measures. **Tracked:** the draft State Council Provisions on minors' healthy
   and safe use of the internet, the draft revision of the Internet Information Services
-  Measures and comprehensive AI legislation. No draft amendment to the three mapped
-  instruments was found as of 17 Nov 2026.
+  Measures, the draft Digital Virtual Human Information Services Measures and comprehensive AI
+  legislation. No draft amendment to the three mapped instruments was found as of 17 Nov 2026.
 - GB/T 45654-2025 (recommended) is under `companions`, cited in rationales, not mapped. All 28
   China mappings carry `reviewer: "PENDING REVIEW"`.
 
