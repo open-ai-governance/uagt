@@ -65,7 +65,9 @@ without disturbing the anchor mappings, each across all 28 controls:
   (`MC-D8-02`), with partial coverage of developer documentation, consumer notice, human review
   and personal-data correction, and `none` on risk management, impact assessment and bias, duties
   its predecessor SB24-205 had and SB26-189 repealed. Enforcement may be qualified by a federal stay
-  order (para 1 refers to legislation replacing or amending SB24-205 enacted this session; it does not name SB26-189, and its reach to SB26-189 is unresolved) and an Attorney General enforcement-discretion statement (see the manifest notes).
+  order (para 1 refers to legislation replacing or amending SB24-205 enacted this session; it does
+  not name SB26-189, and its reach to SB26-189 is unresolved) and an Attorney General
+  enforcement-discretion statement (see the manifest notes).
 
 Their coverage shape (see [`docs/coverage.md`](docs/coverage.md): anchors 61–64% strong vs.
 the others 4–32%) is itself the analytical point — a security/governance/privacy framework
