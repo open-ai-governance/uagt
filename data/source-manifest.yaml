@@ -137,9 +137,10 @@ frameworks:
     obtain_from: "https://leg.colorado.gov/bills/sb26-189"
     required: false
     in_force: "2027-01-01"
-    verified: "2026-12-04 against Session Laws 2026 ch. 131 (text) and the Secretary of State eDocket for 4 CCR 904-6 (tracking no. 2026-00360, with the adopted rules); 2026-11-18 against the coag.gov/ai rulemaking page, the Attorney General's 6 Oct 2026 interim cover letter, ECF 24 and the CourtListener docket in X.AI v. Weiser"
+    verified: "2026-12-05 against Session Laws 2026 ch. 131 (text), Session Laws 2026 ch. 208 (HB26-1263) and the adopted 4 CCR 904-6 (Secretary of State eDocket, tracking no. 2026-00360, fetched 4 Dec 2026); 2026-11-18 against the coag.gov/ai rulemaking page, the Attorney General's 6 Oct 2026 interim cover letter, ECF 24 and the CourtListener docket in X.AI v. Weiser"
     amendments:
-      # Implementing rules: tracked while pending, pinned on adoption (issue #2), like the EU Digital Omnibus.
+            # Implementing rules: tracked while pending and pinned on adoption (issue #2),
+      # like the EU Digital Omnibus.
       - name: "Attorney General rules for the ADMT and Chatbot Safety Acts (4 CCR 904-6, adopted and pinned; not yet effective)"
         status: >
           Notice of proposed rulemaking 11 Aug 2026; interim draft rules and cover page 6
@@ -161,30 +162,28 @@ frameworks:
           the changelog. Authority per the notice: C.R.S. 6-1-108(1) and 6-1-1707 (as
           enacted by SB24-205), and 6-1-1704(4), 6-1-1705(3) and 6-1-1706(5) (as amended by
           SB26-189). Sources: https://coag.gov/ai/ and
-          https://www.sos.state.co.us/CCR/eDocketDetails.do?trackingNum=2026-00360. The
-          rules also implement HB26-1263 (Chatbot Safety Act), which is not part of this
-          framework. X.AI LLC v. Weiser, No. 1:26-cv-01515-DDD-CYC (D. Colo.), ECF 24,
-          minute order of 27 Apr 2026, entered by a Magistrate Judge on the parties' joint
-          stipulated motion to stay (ECF 22); it is a stay and does not purport to be a
-          preliminary injunction. Para 1: the defendant shall not initiate enforcement,
-          including an investigation, for violations of SB24-205 (or legislation replacing
-          or amending it enacted this legislative session) that occurred or may occur on or
-          before 14 days after the court rules on xAI's forthcoming preliminary-injunction
-          motion. Para 2: that motion is due within 28 days after final adoption of the
-          rules. Para 3: case deadlines are stayed. The order does not name SB26-189; para 1
-          refers to legislation replacing or amending SB24-205 enacted this legislative
-          session, and whether it reaches SB26-189 is unresolved. No ruling on that motion
-          appears on the CourtListener docket as fetched 18 Nov 2026. Whether "final
-          adoption" in para 2 means the 19 Nov 2026 adoption or a later step is unresolved.
-          Mappings that cite the rules: MC-D1-02, MC-D3-01, MC-D3-04, MC-D4-01, MC-D5-01,
-          MC-D5-02, MC-D7-01, MC-D8-01, MC-D8-02, MC-D8-03; none changes relationship or
-          confidence. Rule numbers are those of the adopted text (they differ from the 11
-          Aug proposal): Rule 4.2 Developer Obligations in Multiparty Arrangements (titled
-          Midstream Developers on 11 Aug), Rule 4.3 Third Party ADMT, Rule 5 Covered ADMT
-          Developer Obligations (5.2.C intended and harmful uses, 5.2.D instructions for
-          use, monitoring and meaningful human review, 5.2.E training-data categories), Rule
-          6 Material Influence, Rule 7 ADMT Adverse Outcome Disclosures, Rule 8 ADMT
-          Consumer Rights.
+          https://www.sos.state.co.us/CCR/eDocketDetails.do?trackingNum=2026-00360.  X.AI
+          LLC v. Weiser, No. 1:26-cv-01515-DDD-CYC (D. Colo.), ECF 24, minute order of 27
+          Apr 2026, entered by a Magistrate Judge on the parties' joint stipulated motion to
+          stay (ECF 22); it is a stay and does not purport to be a preliminary injunction.
+          Para 1: the defendant shall not initiate enforcement, including an investigation,
+          for violations of SB24-205 (or legislation replacing or amending it enacted this
+          legislative session) that occurred or may occur on or before 14 days after the
+          court rules on xAI's forthcoming preliminary-injunction motion. Para 2: that
+          motion is due within 28 days after final adoption of the rules. Para 3: case
+          deadlines are stayed. The order does not name SB26-189; para 1 refers to
+          legislation replacing or amending SB24-205 enacted this legislative session, and
+          whether it reaches SB26-189 is unresolved. No ruling on that motion appears on the
+          CourtListener docket as fetched 18 Nov 2026. Whether "final adoption" in para 2
+          means the 19 Nov 2026 adoption or a later step is unresolved. Mappings that cite
+          the rules: MC-D1-02, MC-D3-01, MC-D3-04, MC-D4-01, MC-D5-01, MC-D5-02, MC-D7-01,
+          MC-D8-01, MC-D8-02, MC-D8-03; none changes relationship or confidence. Rule
+          numbers are those of the adopted text (they differ from the 11 Aug proposal): Rule
+          4.2 Developer Obligations in Multiparty Arrangements (titled Midstream Developers
+          on 11 Aug), Rule 4.3 Third Party ADMT, Rule 5 Covered ADMT Developer Obligations
+          (5.2.C intended and harmful uses, 5.2.D instructions for use, monitoring and
+          meaningful human review, 5.2.E training-data categories), Rule 6 Material
+          Influence, Rule 7 ADMT Adverse Outcome Disclosures, Rule 8 ADMT Consumer Rights.
     notes: >
       Referenced by C.R.S. section, e.g. C.R.S. 6-1-1704(3). SB26-189 section 1 repealed and
       reenacted part 17, which SB24-205 had created, so the same section numbers carry
