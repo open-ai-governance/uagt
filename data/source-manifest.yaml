@@ -266,6 +266,17 @@ frameworks:
           MC-D4-01, MC-D4-03, MC-D4-04, MC-D5-01, MC-D6-03, MC-D7-01, MC-D7-02, MC-D8-01 and
           MC-D8-02. Source:
           https://www.cac.gov.cn/2026-07/03/c_1784822399677167.htm
+      - name: "Measures for the Administration of Digital Virtual Human Information Services (draft for comment)"
+        status: >
+          Draft published by CAC for comment 3 Apr 2026; comments closed 6 May 2026. A draft,
+          not in force; draft Art.27 leaves the date of entry into force blank. No final text
+          was found (web search, 5 Dec 2026).
+        tracked: true
+        notes: >
+          Listed, not mapped. Draft Art.13 would require a prominent label containing the words
+          "digital human" (数字人) to be shown throughout in the display area, consistent with
+          the national rules on labelling AI-generated synthetic content. If adopted, re-check
+          MC-D4-04. Source: https://www.cac.gov.cn/2026-04/03/c_1776952992709096.htm
       - name: "Comprehensive national AI legislation"
         status: >
           The State Council 2026 legislative work plan (Guobanfa [2026] No. 14) commits to
