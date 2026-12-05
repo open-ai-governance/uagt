@@ -98,6 +98,9 @@ mappings:
     confidence: high
     rationale: >
       The Act contains no cybersecurity or information-security obligation. Cybersecurity
-      uses are excluded from consequential decisions (6-1-1701(3)(b)(VI)), and disclosures
-      may be withheld where they would compromise security programmes (6-1-1704(7)).
+      uses are excluded from consequential decisions (6-1-1701(3)(b)(VI)), and the Act does
+      not require a disclosure to a consumer that would compromise the confidentiality or
+      integrity of cybersecurity, fraud-prevention, anti-money-laundering,
+      counter-terrorist-financing or economic-sanctions compliance programmes required by
+      law (6-1-1704(7)).
     reviewer: "PENDING REVIEW"

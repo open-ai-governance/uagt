@@ -95,11 +95,12 @@ mappings:
     relationship: partial
     confidence: medium
     rationale: >
-      6-1-1702(1) requires developers to give deployers the intended and known harmful uses,
-      training-data categories, known limitations and risks, and instructions for
-      appropriate use, monitoring and meaningful human review. This is documentation for
-      deployers only; consumer-facing transparency is the separate entry below. Scope is
-      limited to covered ADMT in consequential decisions.
+      6-1-1702(1) requires developers to give deployers the intended uses and known harmful
+      or inappropriate uses, the categories of training data (to the extent known), known
+      limitations and risks, instructions for appropriate use, monitoring and meaningful
+      human review (where applicable), and information the deployer needs to comply with
+      6-1-1704. This is documentation for deployers only; consumer-facing transparency is
+      the separate entry below. Scope is limited to covered ADMT in consequential decisions.
     reviewer: "PENDING REVIEW"
   - framework: US-CO-ADMT
     version: "SB26-189 (Sess. Laws 2026, ch. 131)"

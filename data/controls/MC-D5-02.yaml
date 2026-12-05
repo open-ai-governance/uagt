@@ -94,9 +94,10 @@ mappings:
     relationship: partial
     confidence: medium
     rationale: >
-      Meaningful human review requires a trained reviewer who considers the available
+      Meaningful human review requires a trained reviewer who considers relevant, available
       primary evidence, does not default to the system output, and has enough information to
-      understand the output's intended use, limitations, inputs and principal factors.
-      Developers must supply instructions for human review (6-1-1702(1)(d)). It covers only
-      review of adverse decisions on request, not operators generally.
+      understand the output's intended use, material limitations and categories of inputs
+      and the principal factors used to generate it. Developers must supply instructions for
+      meaningful human review, where applicable (6-1-1702(1)(d)). It covers only review of
+      adverse decisions on request, not operators generally.
     reviewer: "PENDING REVIEW"
