@@ -237,7 +237,7 @@ frameworks:
     obtain_from: "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
     required: false
     in_force: "2025-09-01"
-    verified: "2026-12-05 against the official Chinese texts: the two Measures (cac.gov.cn), the full text of GB 45438-2025 as posted by TC260 (tc260.org.cn) and its record on openstd.samr.gov.cn; 2026-11-17 standards metadata on ndls.org.cn"
+    verified: "2026-12-05 against the official Chinese texts: the two Measures (cac.gov.cn), the full text of GB 45438-2025 as posted by TC260 (tc260.org.cn) and its record on openstd.samr.gov.cn; 2026-12-04 the GB 45438-2025 clause numbers cited (cl.1, cl.5, cl.6.1, Annex E) against the official online text on openstd.samr.gov.cn; 2026-11-17 standards metadata on ndls.org.cn"
     amendments:
       # Pending changes that would touch this regime, tracked like Colorado's AG rules.
       # As of 2026-11-17 no draft amendment to the three mapped instruments was found.
