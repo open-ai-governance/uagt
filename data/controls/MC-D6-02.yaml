@@ -89,7 +89,7 @@ mappings:
       Enforcement Decree Art.24 (10^26 FLOPs plus further criteria).
     reviewer: "Vinod Dhiman"
   - framework: US-CO-ADMT
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: null
     label: null
     relationship: none

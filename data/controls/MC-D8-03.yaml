@@ -89,15 +89,27 @@ mappings:
       general GPAI documentation or copyright obligations.
     reviewer: "Vinod Dhiman"
   - framework: US-CO-ADMT
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: null
     label: null
     relationship: none
-    confidence: high
+    confidence: medium
     rationale: >
-      The Act regulates the use of ADMT in consequential decisions, not models. Foundation
-      models and large language models appear only in exclusions (6-1-1701(2)(b)(I)(L),
-      (3)(b)(III)), and conversational tools are excluded where they are not intended for
-      consequential decisions and an acceptable-use policy prohibits that use
-      (6-1-1701(2)(b)(III)(A)-(B)).
+      The Act regulates the use of ADMT in consequential decisions and sets no
+      model-specific or systemic-risk duty. A person doing business in Colorado who develops
+      a component designed, marketed, intended, documented, advertised, configured, or
+      contracted to be used as part of a covered ADMT is a developer (6-1-1701(8)(a)(II)),
+      unless the component was integrated without its actual knowledge
+      (6-1-1701(8)(b)(III)). Foundation models and large language models appear only in
+      exclusions (6-1-1701(2)(b)(I)(L), (3)(b)(III)). Technology that communicates with
+      consumers in natural language or other means readily understood by an average consumer
+      to give information, make referrals or recommendations, answer questions or generate
+      other content is excluded if it is not contracted, advertised, marketed, configured,
+      or intended by a person to be used in a consequential decision and is subject to an
+      acceptable use policy that prohibits generated content from being used in a
+      consequential decision (6-1-1701(2)(b)(III)(A)-(B)). Rule 4.2 requires a developer
+      that integrates another developer's covered ADMT to pass on or incorporate its
+      documentation, and Rule 4.2(D) confirms that a party whose non-covered ADMT is
+      integrated without its knowledge is not a developer; these are documentation duties,
+      not model-level ones.
     reviewer: "PENDING REVIEW"

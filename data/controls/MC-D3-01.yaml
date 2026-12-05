@@ -85,13 +85,16 @@ mappings:
       disclosure of data sources. It imposes no data acquisition or provenance controls.
     reviewer: "Vinod Dhiman"
   - framework: US-CO-ADMT
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1702(1)(b)"
     label: "Developer disclosure of training-data categories"
     relationship: partial
     confidence: low
     rationale: >
       6-1-1702(1)(b) requires developers to tell deployers the categories of data, including
-      personal data, used to train the covered ADMT, to the extent known. This is disclosure
-      of data sources, not control over how data is acquired or a provenance trail.
+      personal data, used to train the covered ADMT, to the extent known; Rule 5.2.E
+      requires enough detail to give deployers a meaningful understanding of the data,
+      including whether it is sensitive or biometric data under the Colorado Privacy Act.
+      This is disclosure of data sources, not control over how data is acquired or a
+      provenance trail.
     reviewer: "PENDING REVIEW"
