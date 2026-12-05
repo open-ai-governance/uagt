@@ -89,7 +89,7 @@ mappings:
       This is a light value-chain allocation, not supplier governance.
     reviewer: "Vinod Dhiman"
   - framework: US-CO-ADMT
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1707"
     label: "Developer-deployer fault allocation; indemnities void"
     relationship: partial
@@ -100,7 +100,10 @@ mappings:
       fault, limits developer liability to uses intended, documented, marketed, advertised,
       configured, or contracted for by the developer (6-1-1707(5)(a)(I)), and, with
       exceptions, voids contract terms that indemnify a party for its own acts or omissions
-      in violation of Colorado anti-discrimination law (6-1-1707(7)). With the developer-to-deployer
-      information duties in 6-1-1702 this is a value-chain allocation, not a
-      supplier-governance process.
+      in violation of Colorado anti-discrimination law (6-1-1707(7)). Downstream developers
+      and deployers may rely on upstream information absent actual knowledge that it is
+      materially inaccurate or incomplete (Rule 4.2(C)), and deployers may contract with
+      third parties that run covered ADMT for them (Rule 4.3(B)). With the
+      developer-to-deployer information duties in 6-1-1702 this is a value-chain allocation,
+      not a supplier-governance process.
     reviewer: "PENDING REVIEW"

@@ -89,7 +89,7 @@ mappings:
       general GPAI documentation or copyright obligations.
     reviewer: "Vinod Dhiman"
   - framework: US-CO-ADMT
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: null
     label: null
     relationship: none
@@ -107,7 +107,9 @@ mappings:
       other content is excluded if it is not contracted, advertised, marketed, configured,
       or intended by a person to be used in a consequential decision and is subject to an
       acceptable use policy that prohibits generated content from being used in a
-      consequential decision (6-1-1701(2)(b)(III)(A)-(B)). Attorney General Rule 4.2, on
-      developers that integrate another developer's covered ADMT, was adopted on 19 Nov 2026
-      but is not yet in effect and is not mapped.
+      consequential decision (6-1-1701(2)(b)(III)(A)-(B)). Rule 4.2 requires a developer
+      that integrates another developer's covered ADMT to pass on or incorporate its
+      documentation, and Rule 4.2(D) confirms that a party whose non-covered ADMT is
+      integrated without its knowledge is not a developer; these are documentation duties,
+      not model-level ones.
     reviewer: "PENDING REVIEW"

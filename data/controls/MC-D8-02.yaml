@@ -88,7 +88,7 @@ mappings:
       measures. A summary must be published under Enforcement Decree Art.27.
     reviewer: "Vinod Dhiman"
   - framework: US-CO-ADMT
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1702(1)-(2)"
     label: "Developer handoff of uses, limits and updates"
     relationship: full
@@ -99,7 +99,11 @@ mappings:
       and instructions for appropriate use, monitoring and meaningful human review, where
       applicable (6-1-1702(1)), and notify them of material updates, intentional and
       substantial modifications and changes to intended use, limitations or risk mitigation
-      (6-1-1702(2)). In an action alleging unlawful discrimination, developer liability is
+      (6-1-1702(2)). Every developer must make its documentation available downstream (Rule
+      4.2(B)), a developer that integrates another's covered ADMT must also pass on or
+      incorporate that developer's documentation (Rule 4.2(A)), and Rule 5.2 sets the
+      content (5.2.C intended and harmful uses; 5.2.D use, monitoring and review
+      instructions). In an action alleging unlawful discrimination, developer liability is
       limited to uses intended, documented, marketed, advertised, configured, or contracted
       for by the developer (6-1-1707(5)(a)(I)). Judgement call: full, because this handoff
       is the core of the developer's duties; partial is arguable, since it is an information
