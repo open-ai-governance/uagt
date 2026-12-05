@@ -26,12 +26,12 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
   the 18 partials: GenAI Art.17 (`MC-D1-03`, `MC-D2-01`), Art.7(1) (`MC-D3-01`, `MC-D8-01`),
   Art.4(2) (`MC-D3-03`, `MC-D6-05`) and Art.13 (`MC-D6-02`, `MC-D6-03`).
 - **Not mapped:** the Deep Synthesis Provisions and the algorithm filing rules (agreed in issue
-  #2), the security-assessment rules (same reasoning), the
-  Interim Measures for the Management of Anthropomorphic AI Interactive Services (a separate
-  regime for companion services; a candidate for its own entry) and the AI ethics review
-  measures (R&D ethics review; named where they bear on a gap). **Tracked:** the draft State Council Provisions on minors' healthy
-  and safe use of the internet, the draft revision of the Internet Information Services
-  Measures, the draft Digital Virtual Human Information Services Measures and comprehensive AI
+  #2), the security-assessment rules (same reasoning), the Interim Measures for the Management
+  of Anthropomorphic AI Interactive Services (a separate regime for companion services; a
+  candidate for its own entry) and the AI ethics review measures (R&D ethics review; named where
+  they bear on a gap). **Tracked:** the draft State Council Provisions on minors' healthy and
+  safe use of the internet, the draft revision of the Internet Information Services Measures,
+  the draft Digital Virtual Human Information Services Measures and comprehensive AI
   legislation. No draft amendment to the three mapped instruments was found as of 17 Nov 2026.
 - GB/T 45654-2025 (recommended) is under `companions`, cited in rationales, not mapped. All 28
   China mappings carry `reviewer: "PENDING REVIEW"`.
