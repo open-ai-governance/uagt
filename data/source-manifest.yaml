@@ -332,21 +332,28 @@ frameworks:
       Provisions on Security Assessment of Internet Information Services with Public-Opinion
       Attributes or Social-Mobilisation Capacity (published 15 Nov 2018, in force 30 Nov 2018;
       https://www.cac.gov.cn/2018-11/15/c_1123716072.htm), which GenAI Art.17 and Labeling
-      Art.12 refer to without naming. (1) and (2) as agreed in issue #2;
-      (3) by the same reasoning, for the maintainer to confirm. Rationales mark references to
-      them "not mapped". CAC enforcement applies (1) and (3) alongside the mapped instruments
-      (typical cases, 15 Sep 2026,
-      https://www.cac.gov.cn/2026-09/15/c_1790876152357946.htm). Also not mapped, each left
-      for the maintainer to decide: the Interim Measures for the Management of Anthropomorphic AI
-      Interactive Services (CAC Order No. 21, in force 15 Jul 2026), for continuous
-      emotional-interaction (companion) services; and the Measures for AI Science and
-      Technology Ethics Review and Services (Trial) (Gongxinbu Lianke [2026] No. 75, MIIT and
-      nine other departments; "the AI ethics review measures"), which require an AI ethics
+      Art.12 refer to without naming. (1) and (2) as agreed in issue #2; (3) by the same
+      reasoning: like (1) and (2), it is a separate, older regime that the mapped instruments
+      refer to, and the assessment duty it gives content to is credited under GenAI Art.17
+      (MC-D2-01). Rationales mark references to them "not mapped". CAC enforcement applies (1)
+      and (3) alongside the mapped instruments (typical cases, 15 Sep 2026,
+      https://www.cac.gov.cn/2026-09/15/c_1790876152357946.htm). Also not mapped (proposed on
+      #8 for the maintainer to confirm or overrule): the Interim Measures for the Management
+      of Anthropomorphic AI Interactive Services (CAC Order No. 21, in force 15 Jul 2026), for
+      continuous emotional-interaction (companion) services; and the Measures for AI Science
+      and Technology Ethics Review and Services (Trial) (Gongxinbu Lianke [2026] No. 75, MIIT
+      and nine other departments; "the AI ethics review measures"), which require an AI ethics
       committee where research involves ethics-sensitive fields (its Art.9, applying the 2023
       S&T Ethics Review Measures Art.4) and an ethics-risk assessment in ethics review of
       in-scope AI R&D (its Arts.2 and 12); in-scope activities must go to the unit's committee
       or, where the unit has none or its committee is not competent, to a service centre the
-      unit has entrusted (its Art.12; centres are set up under its Art.11).
+      unit has entrusted (its Art.12; centres are set up under its Art.11). Reasons: the
+      Anthropomorphic measures are a separate regime for one class of service, as HB26-1263
+      (Chatbot Safety Act) is for US-CO-ADMT, and adding them would move the CN-GENAI pin and
+      need their own 28-control pass, so they are a candidate for a separate entry. The AI
+      ethics review measures govern ethics review of R&D rather than the service duties of the
+      three instruments; rationales name them where they bear on a gap (MC-D1-01, MC-D2-02),
+      as US-CO-ADMT does with the Colorado Privacy Act.
 
 # Companion sources referenced in rationale but not themselves mapped targets. They inform
 # specific domains (e.g. ISO/IEC 42005 for D2 impact assessment; the NIST Generative AI
