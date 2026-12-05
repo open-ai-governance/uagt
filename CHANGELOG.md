@@ -27,9 +27,9 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
   reenacted part 17, dropping SB24-205's risk management program, impact assessments and duty
   of reasonable care against algorithmic discrimination.
 - The Attorney General's implementing rules (4 CCR 904-6, proposed 11 Aug 2026, interim draft
-  6 Oct, hearing held 26 Oct 2026, not adopted as of 18 Nov 2026) are **listed in the manifest,
-  not mapped**. The pin will move once they are adopted. HB26-1263 (Chatbot Safety Act) is not
-  part of this framework.
+  6 Oct, hearing held 26 Oct, adopted 19 Nov 2026; not yet published or in effect as of
+  4 Dec 2026) are **listed in the manifest, not mapped**. The pin will move once they take
+  effect. HB26-1263 (Chatbot Safety Act) is not part of this framework.
 - Enforcement from 1 Jan 2027 may be qualified by a federal stay order (X.AI v. Weiser, ECF 24,
   para 1 of which refers to legislation replacing or amending SB24-205 enacted this session
   without naming SB26-189; its reach to SB26-189 is unresolved) and an Attorney General statement of enforcement discretion; see
