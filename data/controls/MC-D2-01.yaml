@@ -118,8 +118,9 @@ mappings:
     rationale: >
       GenAI Art.17 requires a security assessment, under relevant national provisions (in
       practice the security-assessment rules, not mapped), for services with public-opinion
-      attributes or social-mobilisation capacity. A form of risk assessment, not a continuous
-      lifecycle process; those provisions, not Art.17, set its timing (at launch and on
-      specified changes) and content. Judgement call: partial rather than none. See also GB/T
-      45654-2025 Annex B (recommended companion, not mapped).
+      attributes or social-mobilisation capacity. A form of risk assessment, not a
+      continuous lifecycle process; those provisions, not Art.17, set its timing (at launch
+      or when functions are added, and on listed changes, incidents or official notice) and
+      content. Judgement call: partial rather than none. See also GB/T 45654-2025 Annex B
+      (recommended companion, not mapped).
     reviewer: "PENDING REVIEW"

@@ -237,7 +237,7 @@ frameworks:
     obtain_from: "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
     required: false
     in_force: "2025-09-01"
-    verified: "2026-11-17 against the official Chinese texts: the two Measures (cac.gov.cn) and the full text of GB 45438-2025 as posted by TC260 (tc260.org.cn); standards metadata on ndls.org.cn"
+    verified: "2026-12-05 against the official Chinese texts: the two Measures (cac.gov.cn), the full text of GB 45438-2025 as posted by TC260 (tc260.org.cn) and its record on openstd.samr.gov.cn; 2026-11-17 standards metadata on ndls.org.cn"
     amendments:
       # Pending changes that would touch this regime, tracked like Colorado's AG rules.
       # As of 2026-11-17 no draft amendment to the three mapped instruments was found.
@@ -303,7 +303,10 @@ frameworks:
       of the Central Cyberspace Affairs Commission; published 28 Feb 2025, in force 1 Sep 2025;
       applies to generation and content-dissemination service providers (GB 45438 cl.1). It
       sets methods for Labeling duties (Labeling Art.11), so it is cited by clause number,
-      never as a ref; no standard text is reproduced. Full text as posted by TC260:
+      never as a ref; no standard text is reproduced. Record on the national standards public
+      system, which shows the full text only in its online viewer:
+      https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=F32EA2A561F1886CD8D606513512D547;
+      full text as posted by TC260, used for clause numbers:
       https://www.tc260.org.cn/tc260/tzgg/202503/d547a7044108462b9982228eb2c744ba.shtml;
       record: https://www.ndls.org.cn/standard/detail/2b0a677a2b9c6d7d4dbcadf47730fa33.
       in_force is when the last of the three took effect.
