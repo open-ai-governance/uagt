@@ -92,15 +92,19 @@ mappings:
       published. It assigns accountability for oversight, not a full roles framework.
     reviewer: "Vinod Dhiman"
   - framework: US-CO-ADMT
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1701(15)"
     label: "Meaningful human review by a designated reviewer"
     relationship: partial
     confidence: low
     rationale: >
-      6-1-1701(15) requires the reviewer to be an individual designated by the deployer with
-      authority to approve, modify or override the decision, and 6-1-1707(2) allocates fault
-      between developers and deployers in discrimination actions. Both assign accountability
-      at specific points, not a roles-and-responsibilities framework. Judgement call:
-      partial rather than none.
+      6-1-1701(15) defines meaningful human review as review by an individual designated by
+      the deployer with authority to approve, modify or override the decision, which the
+      deployer must offer on request after an adverse outcome, to the extent commercially
+      reasonable (6-1-1705(1)(a)(II)), and 6-1-1707(2) allocates fault between developers
+      and deployers in discrimination actions. Under the rules a reviewer may be external,
+      but the deployer remains fully accountable (Rule 8.7(C)(1)), and a deployer that uses
+      a third party's covered ADMT keeps all deployer obligations (Rule 4.3(A)). These
+      assign accountability at specific points, not a roles-and-responsibilities framework.
+      Judgement call: partial rather than none.
     reviewer: "PENDING REVIEW"

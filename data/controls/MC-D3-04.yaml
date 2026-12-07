@@ -93,16 +93,19 @@ mappings:
       Protection Act, which is outside this framework's scope.
     reviewer: "Vinod Dhiman"
   - framework: US-CO-ADMT
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1705(1)(a)(I)"
     label: "Request and correction of personal data used in a decision"
     relationship: partial
     confidence: medium
     rationale: >
       After an adverse outcome the deployer must, on request, give instructions for
-      obtaining the personal data used and correcting factually incorrect or materially
-      inaccurate personal data, consistent with 6-1-1306. The adverse-outcome disclosure
-      must also give a process to request details of the ADMT and the types, categories and
-      sources of personal data used, to the extent the deployer has them from the developer
-      (6-1-1704(3)(b)). Wider privacy duties sit outside this framework.
+      requesting the personal data used and correcting factually incorrect or materially
+      inaccurate personal data, consistent with 6-1-1306 (outside part 17; not mapped). The
+      adverse-outcome disclosure must also give a process to request details of the ADMT and
+      the types, categories and sources of personal data used, to the extent the deployer
+      has them from the developer (6-1-1704(3)(b)). Rules 8.2 to 8.6 set request methods,
+      authentication and a 45-day response time (Rules 8.4(A), 8.6(A)) and require access
+      requests to follow 6-1-1306 and its rules (Rule 8.3(A)). Wider privacy duties sit
+      outside this framework.
     reviewer: "PENDING REVIEW"

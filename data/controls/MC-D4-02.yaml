@@ -87,7 +87,7 @@ mappings:
       This is narrower than full system technical documentation.
     reviewer: "Vinod Dhiman"
   - framework: US-CO-ADMT
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1702(4)"
     label: "Developer records demonstrating compliance"
     relationship: partial

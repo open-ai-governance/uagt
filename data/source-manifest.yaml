@@ -4,8 +4,8 @@
 # here (enforced in CI by scripts/build_tables.py --check). Bumping a version here is
 # a deliberate, changelog-worthy event (see GOVERNANCE.md and section 8.6 of the design).
 
-manifest_version: "0.3.0"
-updated: "2026-11-16"
+manifest_version: "0.4.0"
+updated: "2026-12-05"
 
 frameworks:
   - id: ISO-IEC-42001
@@ -124,44 +124,102 @@ frameworks:
       a grace period of at least 1 year for fines (Art.43, up to KRW 30M); this is policy, not
       in the statute.
 
-  # Colorado ADMT law - OPTIONAL attached framework (first US state statute). Maps strongly on
-  # developer-to-deployer documentation and value-chain handoff, partly on consumer notice,
-  # human review and personal-data correction; none on risk management, impact assessment and
-  # the duty of care, which SB24-205 had and SB26-189 repealed.
+  # Colorado ADMT law - OPTIONAL attached framework (first US state statute). Maps strongly
+  # only on the developer-to-deployer handoff of limits and updates (MC-D8-02), partly on
+  # developer documentation, consumer notice, human review and personal-data correction; none
+  # on risk management, impact assessment and the duty of care, which SB24-205 had and
+  # SB26-189 repealed.
   - id: US-CO-ADMT
-    name: "Colorado SB26-189 - Automated Decision-Making Technology in Consequential Decisions (C.R.S. 6-1-1701 to 6-1-1709)"
-    version: "SB26-189 (Sess. Laws 2026, ch. 131)"
-    structure: "C.R.S. title 6, article 1, part 17: definitions (1701), developer documentation (1702), deployer records (1703), notices and post-adverse-outcome disclosures (1704), consumer rights (1705), enforcement (1706), liability allocation (1707), exemptions (1708), no new private right of action (1709)"
+    name: "Colorado SB26-189 - Automated Decision-Making Technology in Consequential Decisions (C.R.S. 6-1-1701 to 6-1-1709), with the Attorney General's rules (4 CCR 904-6)"
+    version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
+    structure: "C.R.S. title 6, article 1, part 17: definitions (1701), developer documentation (1702), deployer records (1703), notices and post-adverse-outcome disclosures (1704), consumer rights (1705), enforcement (1706), liability allocation (1707), exemptions (1708), no new private right of action (1709); + 4 CCR 904-6 Rules 1-8 (general, definitions, consumer communications, multiparty arrangements, developer obligations, material influence, adverse-outcome disclosures, consumer rights)"
     issuer: "State of Colorado (General Assembly; enforced by the Attorney General)"
     obtain_from: "https://leg.colorado.gov/bills/sb26-189"
     required: false
     in_force: "2027-01-01"
-    verified: "2026-11-16 against the signed act and Session Laws 2026 ch. 131 (leg.colorado.gov)"
+    verified: "2026-12-05 against Session Laws 2026 ch. 131 (text), Session Laws 2026 ch. 208 (HB26-1263) and the adopted 4 CCR 904-6 (Secretary of State eDocket, tracking no. 2026-00360, fetched 4 Dec 2026); the CourtListener docket in X.AI v. Weiser and the Justice Department press release of 24 Apr 2026 (No. 26-399); 2026-11-18 against the coag.gov/ai rulemaking page, the Attorney General's 6 Oct 2026 interim cover letter and ECF 24"
     amendments:
-      # Implementing rules, tracked the way the EU Digital Omnibus was while pending.
-      - name: "Attorney General rules for the ADMT and Chatbot Safety Acts (4 CCR 904-6, proposed)"
+            # Implementing rules: tracked while pending and pinned on adoption (issue #2),
+      # like the EU Digital Omnibus.
+      - name: "Attorney General rules for the ADMT and Chatbot Safety Acts (4 CCR 904-6, adopted and pinned; not yet effective)"
         status: >
-          Notice of proposed rulemaking 11 Aug 2026; comment period opened 11 Aug 2026; hearing
-          set for 26 Oct 2026, continuing as needed. Not adopted as of the verified date. The Act
-          requires the 1704(4) and 1705(3) rules on or before 1 Jan 2027.
+          Notice of proposed rulemaking 11 Aug 2026; interim draft rules and cover page 6
+          Oct 2026; regulatory analysis 21 Oct 2026; formal hearing held 26 Oct 2026;
+          written comments considered if received by 26 Oct 2026 11:59 PM MST (or the last
+          day of the hearing, if it continued, per the 6 Oct cover page). Adopted 19 Nov
+          2026; Attorney General opinion requested 20 Nov 2026 (Secretary of State eDocket,
+          tracking no. 2026-00360, as fetched 4 Dec 2026, which shows no Colorado Register
+          publication or effective date). Rule 1.3 of the adopted rules makes them effective
+          on the date the Secretary of State publishes. The Act requires the 1704(4) and
+          1705(3) rules on or before 1 Jan 2027.
         tracked: true
         notes: >
-          Listed, not mapped. Mappings reflect the statute only; pin once the rules are adopted,
-          with a changelog entry. Authority per the notice: C.R.S. 6-1-108(1) and 6-1-1707 (as
-          enacted by SB24-205), and 6-1-1704(4), 6-1-1705(3) and 6-1-1706(5) (as amended by
-          SB26-189). Source: https://coag.gov/ai/. The rules also implement HB26-1263 (Chatbot
-          Safety Act), which is not part of this framework. A federal court order of 27 Apr 2026
-          in X.AI LLC v. Weiser (D. Colo.) bars enforcement of SB24-205 or legislation amending
-          it until the Attorney General completes rulemaking and the court rules (per the
-          Legislative Council final fiscal note of 8 Sep 2026).
+          Pinned as adopted on 19 Nov 2026 (issue #2: pin once adopted). Rationales cite them
+          as "Rule n"; refs stay on the statute. Only the ADMT rules (Rules 1-8) are used;
+          Rules 9-14 implement HB26-1263 and are not part of this framework. Still tracked: if
+          the text published in the Colorado Register differs from the adopted text, or the
+          effective date changes how a mapping reads, re-check and record it in the changelog.
+          Authority per the notice: C.R.S. 6-1-108(1) and 6-1-1707 (as enacted by SB24-205),
+          and 6-1-1704(4), 6-1-1705(3) and 6-1-1706(5) (as amended by SB26-189). Sources:
+          https://coag.gov/ai/ and
+          https://www.sos.state.co.us/CCR/eDocketDetails.do?trackingNum=2026-00360. X.AI LLC
+          v. Weiser, No. 1:26-cv-01515-DDD-CYC (D. Colo.), ECF 24, minute order of 27 Apr
+          2026, entered by a Magistrate Judge on the parties' joint stipulated motion to stay
+          (ECF 22); it is a stay and does not purport to be a preliminary injunction. Para 1:
+          the defendant shall not initiate enforcement, including an investigation, for
+          violations of SB24-205 (or legislation replacing or amending it enacted this
+          legislative session) that occurred or may occur on or before 14 days after the court
+          rules on xAI's forthcoming preliminary-injunction motion. Para 2: that motion is due
+          within 28 days after final adoption of the rules. Para 3: case deadlines are stayed.
+          The order does not name SB26-189; para 1 refers to legislation replacing or amending
+          SB24-205 enacted this legislative session, and whether it reaches SB26-189 is
+          unresolved. The United States intervened as a plaintiff (unopposed motion, ECF 12,
+          24 Apr 2026, with an order on it the same day; Justice Department press release No.
+          26-399). On the CourtListener docket as fetched 5 Dec 2026 the last known filing is
+          ECF 28 of 16 Nov 2026 (an attorney withdrawal); no preliminary-injunction motion or
+          ruling appears. Whether "final adoption" in para 2 means the 19 Nov 2026 adoption
+          (which would put the motion due by 17 Dec 2026) or a later step is unresolved.
+          Mappings that cite the rules: MC-D1-02, MC-D3-01, MC-D3-04, MC-D4-01, MC-D5-01,
+          MC-D5-02, MC-D7-01, MC-D8-01, MC-D8-02, MC-D8-03; none changes relationship or
+          confidence. Rule numbers are those of the adopted text (they differ from the 11 Aug
+          proposal): Rule 4.2 Developer Obligations in Multiparty Arrangements (titled
+          Midstream Developers on 11 Aug), Rule 4.3 Third Party ADMT, Rule 5 Covered ADMT
+          Developer Obligations (5.2.C intended and harmful uses, 5.2.D instructions for use,
+          monitoring and meaningful human review, 5.2.E training-data categories), Rule 6
+          Material Influence, Rule 7 ADMT Adverse Outcome Disclosures, Rule 8 ADMT Consumer
+          Rights.
     notes: >
       Referenced by C.R.S. section, e.g. C.R.S. 6-1-1704(3). SB26-189 section 1 repealed and
-      reenacted part 17, which SB24-205 had created, so the same section numbers carry different
-      text: refs here mean the reenacted part, and "former" in a rationale cites SB24-205. Signed
-      14 May 2026. The Act takes effect 1 Jan 2027 and applies to consequential decisions made on
-      or after that date; 6-1-1704(4), 6-1-1705(3) and 6-1-1706(6) took effect on passage
-      (SB26-189 section 5(2)). Enforcement is by the Attorney General only, as a deceptive trade
-      practice; there is no private right of action (6-1-1706).
+      reenacted part 17, which SB24-205 had created, so the same section numbers carry
+      different text: refs here mean the reenacted part, and "former" in a rationale cites
+      SB24-205. HB26-1263 (Chatbot Safety Act; Sess. Laws 2026, ch. 208, approved 29 May
+      2026) adds definitions to 6-1-1701 ((3.5), (10.5), (12.5), (15.3), (15.5), (16.5) and
+      (18)) and enacts a section numbered 6-1-1708, a number SB26-189 also uses; the
+      Attorney General's adopted rules cite that section as 6-1-1710. Those provisions are
+      not part of this framework, and their final C.R.S. numbering was not checked. Signed
+      14 May 2026. The Act takes effect 1 Jan 2027 and applies to consequential decisions
+      made on or after that date. Section 5(2) lists 6-1-1704(4), 6-1-1705(3) and
+      6-1-1706(6) as taking effect on passage; 6-1-1706(6) is the joinder clause and the
+      Attorney General's rulemaking power is 6-1-1706(5), so the cite may be a drafting
+      slip. The Attorney General enforces 6-1-1702 to 6-1-1705 exclusively (6-1-1706(1)(b)),
+      as a deceptive trade practice (6-1-1706(2)(a)), after a notice of violation with 60
+      days to cure where cure is deemed possible, and without a cure period for knowing or
+      repeated violations (6-1-1706(3)(a)-(c); repealed 1 Jan 2030, 6-1-1706(3)(f)). The Act
+      creates no new private right of action and leaves existing remedies in place
+      (6-1-1706(4), 6-1-1709(1)); 6-1-1707 sets liability in discrimination actions under
+      existing law. Enforcement from 1 Jan 2027 may be qualified by the X.AI v. Weiser stay
+      in the amendment note above (which does not name SB26-189; whether it reaches SB26-189
+      is unresolved), and by the Attorney General's statement in the 6 Oct 2026 interim
+      cover letter that its policy is to focus on egregious and intentional violations and
+      to use appropriate discretion while entities come into compliance; that is practice,
+      not statute. Scope: the duties fall on a developer or deployer, each a person doing
+      business in Colorado (6-1-1701(7), (8)(a)), and only for covered ADMT in consequential
+      decisions in the covered domains (6-1-1701(3), (5), (6)). 6-1-1708 deems some insurers
+      compliant, disapplies 6-1-1701 to 6-1-1706 for HIPAA covered entities and their
+      business associates (with exceptions, including employment decisions) and for
+      FDA-overseen medical devices, and 6-1-1704(6) and (9) give creditors and FERPA-subject
+      deployers notice routes. The Attorney General's 6 Oct 2026 cover letter says the law
+      does not apply to governments (that is its view, not statute).
 
 # Companion sources referenced in rationale but not themselves mapped targets. They inform
 # specific domains (e.g. ISO/IEC 42005 for D2 impact assessment; the NIST Generative AI
