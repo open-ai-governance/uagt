@@ -73,3 +73,56 @@ Read downward the spine gives design guidance; read upward it gives an audit tra
 it does **not** convert ISO/IEC 42001 certification or NIST alignment into EU AI Act
 conformity. Only the Article 40 harmonised standards, once adopted, confer that presumption.
 The `none` and `partial` relationships in the data are where these non-equivalences surface.
+
+## Rating rules for scope
+
+A rating compares what the referenced provision requires with the Master Control's objective.
+Scope can be limited in three different ways, and each is treated differently.
+
+**R1. Applicability does not lower a rating.** Every instrument reaches a defined class of
+systems or organisations: the EU AI Act's high-risk systems and general-purpose AI models,
+the Korean Act's high-impact and high-compute AI, Colorado's covered ADMT in consequential
+decisions, China's generative AI services offered to the public, or the scope an organisation sets for an ISO management system. A mapping is
+rated on what the provision requires of the systems it does reach. Whether a particular
+system is reached is an applicability question; it is recorded once per framework in the
+source manifest (`applicability`) and repeated in [coverage.md](coverage.md), not in each
+rating. If applicability lowered ratings, almost every statutory mapping would be `partial`
+and the rating would say nothing about substance.
+
+**R2. A subject-matter limit lowers a rating to `partial`.** When the referenced requirement
+is itself confined to a subject narrower than the control, and its own wording names that
+subject (information security, security incidents, PII), the mapping is `partial` even where
+the mechanism matches. ISO/IEC 27001 A.5.19 governs *information security* in supplier
+relationships, so it is `partial` for AI supplier governance; ISO/IEC 27701 7.2.6 governs
+contracts with *PII* processors and is rated the same way. The exception is a control whose
+objective lies wholly inside that subject (MC-D6-03 for security, MC-D3-04 for privacy),
+where `full` or `superset` is possible. Requirements whose wording names no subject
+(logging, reporting lines, vendor risk, asset inventory) can be `full`.
+
+**R3. An addressee limit lowers a rating to `partial`.** When the control names more than
+one audience or actor ("deployers and users") and the provision addresses only some of them,
+the mapping is `partial`. Another mapping in the same framework may cover the rest: EU AI Act
+Art.13 informs deployers, while Art.50 and Art.86 inform affected persons.
+
+**R4. Ratings describe instruments, not jurisdictions.** Each legal framework is a single
+instrument. `none` or `partial` means that instrument does not cover the control; it does not
+mean the jurisdiction's law is silent. Duties often sit in adjacent law that is not mapped:
+personal data falls under Korea's Personal Information Protection Act alongside the AI Basic
+Act, and under the Colorado Privacy Act alongside the ADMT law. The same would hold for any
+jurisdiction added later; in Australia, for example, the Privacy Act 1988 (Cth) applies to AI
+systems that handle personal information. The manifest lists known adjacent law for each legal
+framework (`adjacent_instruments`), and [coverage.md](coverage.md#reading-gaps-in-legal-instruments)
+shows it beside the coverage figures.
+
+Rationales revised under these rules name the rule they rely on (for example "rule R2");
+older rationales give the same reasons in words.
+
+## Review status
+
+Each mapping records a first `reviewer`. To date the first reviewer for every signed-off
+mapping is the maintainer, and mappings awaiting sign-off are marked `PENDING REVIEW` (a
+release cannot be tagged while any remain). That is a single-reviewer process. An optional
+`second_reviewer` field records an independent second review by someone with standards,
+audit or legal experience; [coverage.md](coverage.md#review-status) reports how many mappings
+have one. Independent second review, not general endorsement, is what would most strengthen
+the crosswalk's validation.

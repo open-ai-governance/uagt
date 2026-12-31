@@ -65,8 +65,7 @@ mappings:
     relationship: partial
     confidence: medium
     rationale: >
-      BAI07 requires acceptance testing before transition; aligns with TEVV but is change-
-      acceptance-scoped.
+      BAI07 requires acceptance testing before transition; aligns with TEVV but is change-acceptance-scoped.
     reviewer: "Vinod Dhiman"
   - framework: ISO-IEC-27701
     version: "2019"

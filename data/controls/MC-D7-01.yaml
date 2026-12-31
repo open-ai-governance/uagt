@@ -54,8 +54,7 @@ mappings:
     relationship: partial
     confidence: medium
     rationale: >
-      CC7.2 (with CC4.1) provides ongoing operational monitoring; it supports post-
-      deployment monitoring but is security-focused, not AI post-market surveillance.
+      CC7.2 (with CC4.1) provides ongoing operational monitoring; it supports post-deployment monitoring but is security-focused, not AI post-market surveillance.
     reviewer: "Vinod Dhiman"
   - framework: COBIT-2019
     version: "2019"
@@ -84,9 +83,12 @@ mappings:
     relationship: partial
     confidence: medium
     rationale: >
-      Art.32(1)(2) requires a risk-management system that monitors and responds to AI safety
-      incidents. It applies only to high-compute systems.
-    reviewer: "Vinod Dhiman"
+      Art.32(1)(2) requires a risk-management system that monitors and responds to AI
+      safety incidents. Partial because monitoring is limited to safety incidents, with no
+      general plan for monitoring performance in operation. It applies only to systems
+      above the compute threshold in Enforcement Decree Art.24; that limit is not a reason
+      for the rating (rule R1).
+    reviewer: "PENDING REVIEW"
   - framework: US-CO-ADMT
     version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1702(2)"

@@ -32,11 +32,17 @@ mappings:
     version: "2024/1689 am. 2026/1744"
     ref: "Art.13"
     label: "Transparency and provision of information to deployers"
-    relationship: full
+    relationship: partial
     confidence: high
     rationale: >
-      Art.13 requires transparency and instructions for use for deployers.
-    reviewer: "Vinod Dhiman"
+      Art.13 requires providers to design high-risk systems so their operation is
+      sufficiently transparent and to give deployers instructions for use. It is addressed
+      to deployers only. Information for affected persons comes from other articles
+      (Art.26(11) notice by deployers of Annex III systems, Art.50 transparency to natural
+      persons, Art.86 right to explanation), so this reference covers one of the control's
+      two audiences (rule R3). Its limitation to high-risk systems does not lower the
+      rating (rule R1).
+    reviewer: "PENDING REVIEW"
   - framework: ISO-IEC-27001
     version: "2022/Amd 1:2024"
     ref: null
@@ -85,9 +91,12 @@ mappings:
     confidence: medium
     rationale: >
       Art.34(1)(2) requires a plan to explain final outputs, their key criteria and the
-      training data, where technically feasible. Art.31(1) adds advance notice that a service
-      is AI-based. Scope is limited to high-impact and generative AI.
-    reviewer: "Vinod Dhiman"
+      training data, where technically feasible, and Art.31(1) adds advance notice that a
+      service is AI-based. Partial because the duty is to have an explanation plan,
+      qualified by technical feasibility, rather than to give deployers and users the
+      information itself. Art.34 applies to high-impact AI and Art.31 to generative and
+      high-impact AI; that limit is not a reason for the rating (rule R1).
+    reviewer: "PENDING REVIEW"
   - framework: US-CO-ADMT
     version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: "C.R.S. 6-1-1702(1)"
@@ -95,12 +104,14 @@ mappings:
     relationship: partial
     confidence: medium
     rationale: >
-      6-1-1702(1) requires developers to give deployers the intended uses and known harmful
-      or inappropriate uses, the categories of training data (to the extent known), known
-      limitations and risks, instructions for appropriate use, monitoring and meaningful
-      human review (where applicable), and information the deployer needs to comply with
-      6-1-1704. This is documentation for deployers only; consumer-facing transparency is
-      the separate entry below. Scope is limited to covered ADMT in consequential decisions.
+      6-1-1702(1) requires developers to give deployers the intended uses and known
+      harmful or inappropriate uses, the categories of training data (to the extent
+      known), known limitations and risks, instructions for appropriate use, monitoring
+      and meaningful human review (where applicable), and information the deployer needs
+      to comply with 6-1-1704. This is documentation for deployers only, so it covers one
+      of the control's two audiences (rule R3); consumer-facing transparency is the
+      separate entry below. The Act applies only to covered ADMT in consequential
+      decisions; that limit is not a reason for the rating (rule R1).
     reviewer: "PENDING REVIEW"
   - framework: US-CO-ADMT
     version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
@@ -113,8 +124,10 @@ mappings:
       plain-language account of the decision and the ADMT's role within 30 days, with a
       process to request more information (6-1-1704(1), (3)). Rule 7 sets the form, timing
       and content of the adverse-outcome disclosure, with sector examples (Rules 7.2 to
-      7.5). This explains the decision, not the system's general operation. Scope is limited
-      to covered ADMT in consequential decisions.
+      7.5). Partial because this explains the decision, not the system's general
+      operation, and is addressed to consumers only (rule R3). The Act applies only to
+      covered ADMT in consequential decisions; that limit is not a reason for the rating
+      (rule R1).
     reviewer: "PENDING REVIEW"
   - framework: CN-GENAI
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"

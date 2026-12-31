@@ -4,8 +4,8 @@
 # here (enforced in CI by scripts/build_tables.py --check). Bumping a version here is
 # a deliberate, changelog-worthy event (see GOVERNANCE.md and section 8.6 of the design).
 
-manifest_version: "0.4.0"
-updated: "2026-12-05"
+manifest_version: "0.5.0"
+updated: "2026-12-31"
 
 frameworks:
   - id: ISO-IEC-42001
@@ -13,6 +13,7 @@ frameworks:
     version: "2023"
     structure: "Management-system clauses (4-10) + Annex A controls (A.x)"
     issuer: "ISO/IEC"
+    applicability: "Organisations operating an AI management system; reaches the AI systems inside the scope the organisation defines (clause 4.3)."
     obtain_from: "https://www.iso.org/standard/81230.html"
     notes: "Referenced by clause number and Annex A control id only; text not reproduced."
 
@@ -21,6 +22,7 @@ frameworks:
     version: "1.0"
     structure: "Functions: GOVERN / MAP / MEASURE / MANAGE, with categories and subcategories"
     issuer: "NIST"
+    applicability: "Voluntary; any organisation that designs, develops, deploys or uses AI systems."
     obtain_from: "https://doi.org/10.6028/NIST.AI.100-1"
     notes: "Subcategory ids used, e.g. MAP-2.3, GOVERN-1.1."
 
@@ -29,6 +31,10 @@ frameworks:
     version: "2024/1689 am. 2026/1744"
     structure: "113 articles + 14 annexes, risk-tiered obligations"
     issuer: "European Union"
+    applicability: "Providers, deployers, importers and distributors of AI systems placed on the EU market or whose output is used in the EU (Art.2). Most mapped obligations apply to high-risk AI systems (Art.6, Annexes I and III); Art.50 applies to certain AI systems and Arts.53-55 to general-purpose AI models."
+    adjacent_instruments:
+      - "Regulation (EU) 2016/679 (GDPR): personal data processed by AI systems"
+      - "Union harmonisation legislation listed in Annex I: product safety for AI in regulated products"
     obtain_from: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
     amendments:
       - name: "Digital Omnibus on AI"
@@ -62,6 +68,7 @@ frameworks:
     version: "2022/Amd 1:2024"
     structure: "Management-system clauses (4-10) + Annex A: 93 controls in 4 themes (A.5 Organizational, A.6 People, A.7 Physical, A.8 Technological)"
     issuer: "ISO/IEC"
+    applicability: "Organisations operating an information security management system; reaches the information and assets inside the ISMS scope (clause 4.3)."
     obtain_from: "https://www.iso.org/standard/27001"
     required: false
     notes: >
@@ -75,6 +82,7 @@ frameworks:
     version: "2017"
     structure: "Common Criteria CC1-CC9 (Security) + Availability (A1), Processing Integrity (PI1), Confidentiality (C1), Privacy (P1-P8)"
     issuer: "AICPA"
+    applicability: "Service organisations reporting on controls for the trust services categories selected for the examination."
     obtain_from: "https://www.aicpa-cima.com/resources/landing/system-and-organization-controls-soc-suite-of-services"
     required: false
     notes: "2017 TSC (with 2022 revised points of focus). Referenced by criterion id only; text not reproduced."
@@ -86,6 +94,7 @@ frameworks:
     version: "2019"
     structure: "40 governance/management objectives across EDM, APO, BAI, DSS, MEA domains"
     issuer: "ISACA"
+    applicability: "Governance and management of enterprise information and technology."
     obtain_from: "https://www.isaca.org/resources/cobit"
     required: false
     notes: "Referenced by objective id only; text not reproduced."
@@ -97,6 +106,7 @@ frameworks:
     version: "2019"
     structure: "Extends ISO/IEC 27001/27002 + PIMS-specific guidance (clause 7 PII controllers, clause 8 PII processors)"
     issuer: "ISO/IEC"
+    applicability: "PII controllers and processors operating a privacy information management system as an extension of an ISMS."
     obtain_from: "https://www.iso.org/standard/71670.html"
     required: false
     superseded_by:
@@ -113,6 +123,9 @@ frameworks:
     version: "Act No. 20676 am. 21311"
     structure: "Act articles (Ch. IV Arts. 27-36: ethics, transparency, safety, high-impact AI, impact assessment, domestic representative) + Enforcement Decree (Presidential Decree No. 36053, as amended by Nos. 36506 and 36580)"
     issuer: "Republic of Korea (MSIT)"
+    applicability: "AI business operators (developers and providers) serving the Korean market. Most mapped duties apply to high-impact AI (Arts.33-35); Art.31 applies to generative and high-impact AI, and Art.32 to systems above the compute threshold in Enforcement Decree Art.24."
+    adjacent_instruments:
+      - "Personal Information Protection Act (PIPA): personal data processed by AI systems"
     obtain_from: "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=282791&efYd=20260721&chrClsCd=010202&ancYnChk=0"
     required: false
     in_force: "2026-01-22"
@@ -134,6 +147,10 @@ frameworks:
     version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     structure: "C.R.S. title 6, article 1, part 17: definitions (1701), developer documentation (1702), deployer records (1703), notices and post-adverse-outcome disclosures (1704), consumer rights (1705), enforcement (1706), liability allocation (1707), exemptions (1708), no new private right of action (1709); + 4 CCR 904-6 Rules 1-8 (general, definitions, consumer communications, multiparty arrangements, developer obligations, material influence, adverse-outcome disclosures, consumer rights)"
     issuer: "State of Colorado (General Assembly; enforced by the Attorney General)"
+    applicability: "Developers and deployers of covered automated decision-making technology used to make, or materially influence, consequential decisions about Colorado consumers (6-1-1701)."
+    adjacent_instruments:
+      - "Colorado Privacy Act (C.R.S. 6-1-1301 et seq.): personal data, including access and correction (6-1-1306)"
+      - "Colorado anti-discrimination laws: the substantive duty not to discriminate, enforced in actions under 6-1-1707"
     obtain_from: "https://leg.colorado.gov/bills/sb26-189"
     required: false
     in_force: "2027-01-01"
@@ -234,6 +251,13 @@ frameworks:
     version: "Interim Measures 2023 + Labeling Measures 2025 + GB 45438-2025"
     structure: "Interim Measures (24 articles in 5 chapters: general provisions, technology development and governance, service norms, supervision and liability, supplementary) + Labeling Measures (14 articles: explicit and implicit labels, platform and app-store duties, user agreements, logs, user declarations) + GB 45438-2025 (mandatory national standard on labelling methods: explicit labels cl.5, implicit labels cl.6, metadata format Annex E)"
     issuer: "People's Republic of China (CAC with other departments for the two Measures; SAMR and SAC for GB 45438-2025)"
+    applicability: "Providers of generative AI services offered to the public in mainland China, including through an API (GenAI Art.2); development or use without such a service is excluded (GenAI Art.2 para.3). The labelling duties reach providers under the Algorithmic Recommendation, Deep Synthesis or Interim Measures rules, and also content-dissemination platforms, app stores and users (Labeling Arts.2, 6, 7 and 10). The security assessment and algorithm filing in GenAI Art.17 apply only to services with public-opinion attributes or social-mobilisation capacity."
+    adjacent_instruments:
+      - "Personal Information Protection Law: personal information, including personal-information impact assessment (Art.55)"
+      - "Cybersecurity Law and Data Security Law: network and data security (parent laws under GenAI Art.1)"
+      - "Network Data Security Management Regulations (State Council Order No. 790): training-data security duties (Art.19)"
+      - "Deep Synthesis Provisions and Algorithmic Recommendation Provisions, including algorithm filing"
+      - "Security-assessment rules for services with public-opinion attributes, and the AI ethics review measures"
     obtain_from: "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm"
     required: false
     in_force: "2025-09-01"

@@ -44,13 +44,14 @@ mappings:
     version: "2022/Amd 1:2024"
     ref: "10.1"
     label: "Continual improvement"
-    relationship: full
-    confidence: high
+    relationship: partial
+    confidence: medium
     rationale: >
-      ISO/IEC 27001 clauses 9-10 (monitoring, internal audit, management review, continual
-      improvement) share the Harmonised Structure with ISO/IEC 42001 and fully provide this
-      control.
-    reviewer: "Vinod Dhiman"
+      Clauses 9-10 (monitoring, internal audit, management review, continual improvement)
+      share the Harmonised Structure with ISO/IEC 42001, but they evaluate and improve the
+      information security management system. They reach AI governance only where it is
+      brought inside the ISMS (rule R2).
+    reviewer: "PENDING REVIEW"
   - framework: SOC-2
     version: "2017"
     ref: "CC4.2"

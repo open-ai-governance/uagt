@@ -57,8 +57,7 @@ mappings:
     relationship: partial
     confidence: medium
     rationale: >
-      CC1.4 (commitment to competence) supports training and capability, but is not AI-
-      literacy-specific.
+      CC1.4 (commitment to competence) supports training and capability, but is not AI-literacy-specific.
     reviewer: "Vinod Dhiman"
   - framework: COBIT-2019
     version: "2019"

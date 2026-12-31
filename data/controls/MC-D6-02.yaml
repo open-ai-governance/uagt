@@ -85,9 +85,12 @@ mappings:
     confidence: medium
     rationale: >
       Art.32(1) requires lifecycle risk identification, assessment and mitigation, plus a
-      safety-incident risk system, but only for systems above the compute threshold in
-      Enforcement Decree Art.24 (10^26 FLOPs plus further criteria).
-    reviewer: "Vinod Dhiman"
+      system to monitor and respond to safety incidents. Partial because it is a
+      risk-management duty and sets no robustness requirement against errors, faults,
+      drift or adversarial conditions. It applies only to systems above the compute
+      threshold in Enforcement Decree Art.24 (10^26 FLOPs plus further criteria); that
+      limit is not a reason for the rating (rule R1).
+    reviewer: "PENDING REVIEW"
   - framework: US-CO-ADMT
     version: "SB26-189 (Sess. Laws 2026, ch. 131) + 4 CCR 904-6 (adopted 19 Nov 2026)"
     ref: null

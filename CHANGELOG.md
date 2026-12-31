@@ -36,6 +36,34 @@ standard changes, MINOR for added controls/mappings, PATCH for corrections.
 - GB/T 45654-2025 (recommended) is under `companions`, cited in rationales, not mapped. All 28
   China mappings carry `reviewer: "PENDING REVIEW"`.
 
+### Changed: scope rules applied consistently (PATCH)
+Prompted by informal comments on a few entries from a reader with regulatory expertise. The
+comments were not a review or endorsement of UAGT and should not be cited as one.
+- **New stated rules** in [docs/methodology.md](docs/methodology.md#rating-rules-for-scope):
+  which systems an instrument reaches does not lower a rating (R1); a requirement whose own
+  wording confines it to a narrower subject is `partial` (R2); so is a requirement addressed to
+  only some of a control's audiences (R3); and a `none` on a statute is a gap in that
+  instrument, not in the jurisdiction's law (R4).
+- **MC-D4-01** EU AI Act Art.13 `full` → `partial` (R3): it informs deployers only; affected
+  persons are informed under Art.26(11), Art.50 and Art.86. The Korean and Colorado rationales
+  on this control and the Korean rationales on `MC-D6-02` and `MC-D7-01` no longer give the
+  instrument's reach as a reason for `partial`; their ratings stand on substance (R1).
+- **ISO/IEC 27701** `none` → `partial` on `MC-D8-01` (7.2.6 contracts with PII processors, with
+  6.12) and `MC-D7-02` (6.13 incident management for PII) (R2).
+- **ISO/IEC 27001** `full` → `partial` on `MC-D1-02` (A.5.2), `MC-D7-02` (A.5.24), `MC-D7-03`
+  (10.1) and `MC-D8-01` (A.5.19), and **SOC 2** CC7.4 `full` → `partial` on `MC-D7-02` (R2):
+  each is confined by its own wording to information security or security incidents. COBIT 2019
+  and the subject-neutral SOC 2 and ISO/IEC 27001 references (CC1.3, CC4.2, CC9.2, A.8.15) keep
+  their ratings.
+- **Manifest 0.5.0:** every framework now states its `applicability`, and legal frameworks list
+  `adjacent_instruments` (law not mapped, e.g. GDPR, Korea's PIPA, the Colorado Privacy Act).
+  [docs/coverage.md](docs/coverage.md) shows both, and adds a review-status section.
+- **Schema:** optional `second_reviewer` on each mapping, for independent second review (see
+  [CONTRIBUTING.md](CONTRIBUTING.md#second-review)). None recorded yet.
+- Every changed mapping is `PENDING REVIEW` until the maintainer signs it off.
+- Fixed words split by line-wrapping in twelve rationales and objectives (e.g. "third- party").
+
+
 ### Added — MINOR: Colorado ADMT law
 - **9th framework: Colorado SB26-189** (`US-CO-ADMT`, Automated Decision-Making Technology,
   C.R.S. 6-1-1701 to 6-1-1709; signed 14 May 2026, Sess. Laws 2026 ch. 131, in force 1 Jan 2027),
