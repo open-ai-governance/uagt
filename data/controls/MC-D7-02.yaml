@@ -41,22 +41,25 @@ mappings:
     version: "2022/Amd 1:2024"
     ref: "A.5.24"
     label: "Information security incident management planning and preparation"
-    relationship: full
-    confidence: high
+    relationship: partial
+    confidence: medium
     rationale: >
-      A.5.24 with A.5.25-A.5.26 establishes incident management planning, assessment, and
-      response - a strong match for incident reporting and corrective action.
-    reviewer: "Vinod Dhiman"
+      A.5.24 with A.5.25-A.5.27 establishes information security incident management:
+      planning, assessment, response and learning. It covers security incidents, not AI
+      malfunctions or harms such as unsafe or discriminatory outputs, and sets no duty to
+      report to authorities (rule R2).
+    reviewer: "PENDING REVIEW"
   - framework: SOC-2
     version: "2017"
     ref: "CC7.4"
     label: "Responds to identified security incidents"
-    relationship: full
+    relationship: partial
     confidence: medium
     rationale: >
-      CC7.3-CC7.5 establish incident evaluation, response, and recovery - a strong match for
-      incident reporting and corrective action.
-    reviewer: "Vinod Dhiman"
+      CC7.3-CC7.5 establish evaluation of security events, response to security incidents
+      and recovery. They cover incidents within the trust services scope, not AI
+      malfunctions and harms generally (rule R2).
+    reviewer: "PENDING REVIEW"
   - framework: COBIT-2019
     version: "2019"
     ref: "DSS02"
@@ -69,14 +72,16 @@ mappings:
     reviewer: "Vinod Dhiman"
   - framework: ISO-IEC-27701
     version: "2019"
-    ref: null
-    label: null
-    relationship: none
-    confidence: high
+    ref: "6.13"
+    label: "Information security incident management (PII)"
+    relationship: partial
+    confidence: medium
     rationale: >
-      ISO/IEC 27701 is a privacy (PII) management extension to ISO/IEC 27001; it has no
-      equivalent for this non-privacy control.
-    reviewer: "Vinod Dhiman"
+      Clause 6.13 extends ISO/IEC 27002 incident management to PII, including the response
+      to and notification of breaches involving PII. This is a privacy-scoped part of
+      incident reporting and corrective action (rule R2), rated on the same basis as
+      ISO/IEC 27001 A.5.24.
+    reviewer: "PENDING REVIEW"
   - framework: KR-AI-BASIC-ACT
     version: "Act No. 20676 am. 21311"
     ref: "Art.32(2)"

@@ -95,6 +95,10 @@ def validate(controls: list[dict], manifest: dict) -> list[str]:
     # Allowed (framework, version) pairs from the pinned manifest.
     allowed_versions = {fw["id"]: fw["version"] for fw in manifest["frameworks"]}
 
+    for fw in manifest["frameworks"]:
+        if not fw.get("applicability"):
+            problems.append(f"source-manifest.yaml: {fw['id']} has no applicability statement (scope rule R1)")
+
     seen_ids: dict[str, str] = {}
     for ctrl in controls:
         where = ctrl.get("_path", "<unknown>")
@@ -123,6 +127,9 @@ def validate(controls: list[dict], manifest: dict) -> list[str]:
         for m in ctrl.get("mappings", []):
             fw = m.get("framework")
             frameworks_present.add(fw)
+            second = m.get("second_reviewer")
+            if second and (second == m.get("reviewer") or second == "PENDING REVIEW"):
+                problems.append(f"{where}: {fw} second_reviewer must be a different, named person from the first reviewer")
             if fw in allowed_versions and m.get("version") != allowed_versions[fw]:
                 problems.append(
                     f"{where}: {fw} version '{m.get('version')}' "
@@ -216,6 +223,14 @@ def render_gaps_md(controls: list[dict]) -> str:
         "> Mappings where coverage is incomplete (`partial`) or absent (`none`). "
         "These are the analytically valuable outputs (FR3)."
     )
+    lines.append(">")
+    lines.append(
+        "> A gap is a gap in the **instrument**, not in the jurisdiction's law. Duties a statute "
+        "leaves out often sit in adjacent law that is not mapped (for example personal data under "
+        "Korea's PIPA or the Colorado Privacy Act). See the scope rules in "
+        "[methodology.md](methodology.md#rating-rules-for-scope) and the adjacent-law table in "
+        "[coverage.md](coverage.md#reading-gaps-in-legal-instruments)."
+    )
     lines.append("")
     lines.append("| Master Control | Framework | Ref | Relationship | Confidence | Rationale |")
     lines.append("| --- | --- | --- | --- | --- | --- |")
@@ -298,6 +313,46 @@ def render_coverage_md(controls: list[dict], manifest: dict) -> str:
         out.append(f"| {DOMAIN_LABELS.get(domain, domain)} | " + " | ".join(cells) + " |")
     out.append("")
 
+    legal = [fw for fw in manifest["frameworks"] if fw.get("adjacent_instruments")]
+    out.append("## Reading gaps in legal instruments")
+    out.append("")
+    out.append(
+        "Each legal framework here is one instrument. A `none` or `partial` rating means that "
+        "instrument does not cover the control; it does not mean the jurisdiction's law is silent. "
+        "The table lists who each instrument reaches (which does not lower a rating, rule R1) and the "
+        "adjacent law that is **not mapped**. See [methodology.md](methodology.md#rating-rules-for-scope)."
+    )
+    out.append("")
+    out.append("| Framework | Applies to | Adjacent law not mapped |")
+    out.append("| --- | --- | --- |")
+    for fw in legal:
+        adj = "<br>".join(fw["adjacent_instruments"])
+        out.append(f"| {FRAMEWORK_LABELS[fw['id']]} | {fw.get('applicability', '')} | {adj} |")
+    out.append("")
+
+    total = sum(len(c["mappings"]) for c in controls)
+    pending = sum(1 for c in controls for m in c["mappings"] if m["reviewer"] == "PENDING REVIEW")
+    second = sum(1 for c in controls for m in c["mappings"] if m.get("second_reviewer"))
+    reviewers = Counter(m["reviewer"] for c in controls for m in c["mappings"] if m["reviewer"] != "PENDING REVIEW")
+    out.append("## Review status")
+    out.append("")
+    out.append(
+        f"Of {total} mappings, {total - pending} are signed off by a first reviewer and {pending} are "
+        f"`PENDING REVIEW` (a release cannot be tagged while any remain). **{second}** "
+        f"{'has' if second == 1 else 'have'} an independent second review."
+    )
+    out.append("")
+    out.append("| First reviewer | Mappings |")
+    out.append("| --- | ---: |")
+    for name, k in reviewers.most_common():
+        out.append(f"| {name} | {k} |")
+    out.append("")
+    out.append(
+        "Second reviewers with standards, audit or legal experience are the most useful contribution "
+        "to the crosswalk's validation. See [CONTRIBUTING.md](../CONTRIBUTING.md#second-review)."
+    )
+    out.append("")
+
     hard = sorted(
         ((c, m) for c in controls for m in c["mappings"]
          if m["framework"] in REQUIRED_FRAMEWORKS and m["relationship"] == "none"),
@@ -345,6 +400,7 @@ def build_rows(controls: list[dict]) -> list[dict]:
                     "confidence": m["confidence"],
                     "rationale": " ".join((m.get("rationale") or "").split()),
                     "reviewer": m["reviewer"],
+                    "second_reviewer": m.get("second_reviewer") or "",
                 }
             )
     return rows

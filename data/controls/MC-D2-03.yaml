@@ -46,8 +46,7 @@ mappings:
     relationship: partial
     confidence: medium
     rationale: >
-      Clause 6.1.2 requires defined risk acceptance criteria, but scoped to information-
-      security risk rather than AI risk generally.
+      Clause 6.1.2 requires defined risk acceptance criteria, but scoped to information-security risk rather than AI risk generally.
     reviewer: "Vinod Dhiman"
   - framework: SOC-2
     version: "2017"
