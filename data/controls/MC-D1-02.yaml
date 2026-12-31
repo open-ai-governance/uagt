@@ -44,12 +44,14 @@ mappings:
     version: "2022/Amd 1:2024"
     ref: "A.5.2"
     label: "Information security roles and responsibilities"
-    relationship: full
-    confidence: high
+    relationship: partial
+    confidence: medium
     rationale: >
-      A.5.2 defines and allocates security roles and responsibilities, directly analogous to
-      AI governance role assignment.
-    reviewer: "Vinod Dhiman"
+      A.5.2 defines and allocates information security roles and responsibilities. The
+      mechanism matches, but the roles it produces are information security roles, not
+      accountability for the development, deployment and oversight of AI systems (rule
+      R2).
+    reviewer: "PENDING REVIEW"
   - framework: SOC-2
     version: "2017"
     ref: "CC1.3"

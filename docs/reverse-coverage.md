@@ -145,7 +145,7 @@
 | `Art.10` Data and data governance | MC-D3-01 (full), MC-D3-02 (full), MC-D3-03 (full) |
 | `Art.11` Technical documentation | MC-D4-02 (full) |
 | `Art.12` Record-keeping | MC-D4-03 (full) |
-| `Art.13` Transparency and provision of information to deployers | MC-D4-01 (full) |
+| `Art.13` Transparency and provision of information to deployers | MC-D4-01 (partial) |
 | `Art.14` Human oversight | MC-D5-01 (full) |
 | `Art.15` Accuracy, robustness and cybersecurity | MC-D6-01 (full), MC-D6-02 (full), MC-D6-03 (full), MC-D6-04 (partial) |
 | `Art.16` Obligations of providers of high-risk AI systems | MC-D1-02 (partial), MC-D6-05 (partial) |

@@ -119,6 +119,30 @@ def test_validator_flags_filename_id_mismatch():
     assert any("filename" in p for p in problems)
 
 
+def test_validator_flags_second_reviewer_same_as_first():
+    bad = _bad()
+    bad["mappings"][0]["second_reviewer"] = bad["mappings"][0]["reviewer"]
+    problems = bt.validate([bad], MANIFEST)
+    assert any("second_reviewer" in p for p in problems)
+
+
+# --- Scope rules (methodology R1 and R4) -----------------------------------
+
+def test_every_framework_states_its_applicability():
+    for fw in MANIFEST["frameworks"]:
+        assert fw.get("applicability"), fw["id"]
+
+
+def test_statutes_list_adjacent_law_and_coverage_shows_it():
+    by_id = {fw["id"]: fw for fw in MANIFEST["frameworks"]}
+    for fid in ("EU-AI-ACT", "KR-AI-BASIC-ACT", "US-CO-ADMT"):
+        assert by_id[fid].get("adjacent_instruments"), fid
+    md = bt.render_coverage_md(CONTROLS, MANIFEST)
+    assert "## Reading gaps in legal instruments" in md
+    assert "Personal Information Protection Act" in md
+    assert "## Review status" in md
+
+
 # --- Reproducibility (NFR3) ------------------------------------------------
 
 def test_build_json_is_deterministic():

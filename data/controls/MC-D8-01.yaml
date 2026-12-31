@@ -41,12 +41,14 @@ mappings:
     version: "2022/Amd 1:2024"
     ref: "A.5.19"
     label: "Information security in supplier relationships"
-    relationship: full
-    confidence: high
+    relationship: partial
+    confidence: medium
     rationale: >
-      A.5.19 governs information security in supplier relationships, directly matching
-      third-party and supplier governance.
-    reviewer: "Vinod Dhiman"
+      A.5.19 with A.5.20-A.5.22 governs information security in supplier relationships. It
+      covers the security risks that suppliers introduce, not AI-specific supplier risks
+      such as model and data provenance, training-data terms or the allocation of provider
+      and deployer roles (rule R2).
+    reviewer: "PENDING REVIEW"
   - framework: SOC-2
     version: "2017"
     ref: "CC9.2"
@@ -54,8 +56,7 @@ mappings:
     relationship: full
     confidence: high
     rationale: >
-      CC9.2 directly governs vendor and business-partner risk - a strong match for third-
-      party and supplier governance.
+      CC9.2 directly governs vendor and business-partner risk - a strong match for third-party and supplier governance.
     reviewer: "Vinod Dhiman"
   - framework: COBIT-2019
     version: "2019"
@@ -64,19 +65,21 @@ mappings:
     relationship: full
     confidence: high
     rationale: >
-      APO10 governs vendor selection, relationships, and risk - a strong match for third-
-      party and supplier governance.
+      APO10 governs vendor selection, relationships, and risk - a strong match for third-party and supplier governance.
     reviewer: "Vinod Dhiman"
   - framework: ISO-IEC-27701
     version: "2019"
-    ref: null
-    label: null
-    relationship: none
-    confidence: high
+    ref: "7.2.6"
+    label: "Contracts with PII processors"
+    relationship: partial
+    confidence: medium
     rationale: >
-      ISO/IEC 27701 is a privacy (PII) management extension to ISO/IEC 27001; it has no
-      equivalent for this non-privacy control.
-    reviewer: "Vinod Dhiman"
+      Clause 7.2.6 requires contracts with PII processors to address the processor's
+      obligations, and clause 6.12 extends supplier-relationship controls to the
+      protection of PII. This governs suppliers that process personal data: a
+      privacy-scoped part of supplier governance (rule R2), rated on the same basis as
+      ISO/IEC 27001 A.5.19.
+    reviewer: "PENDING REVIEW"
   - framework: KR-AI-BASIC-ACT
     version: "Act No. 20676 am. 21311"
     ref: "Decree Art.27"

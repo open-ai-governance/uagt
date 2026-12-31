@@ -46,6 +46,13 @@ rules and any existing file in `data/controls/` for a worked example. In short:
 
 When `relationship: none`, set `ref` and `label` to `null`.
 
+Where a limit on scope affects the rating, apply the scope rules in
+[docs/methodology.md](docs/methodology.md#rating-rules-for-scope) and name the rule in the
+rationale: which systems an instrument reaches does not lower a rating (R1); a requirement
+whose own wording confines it to a narrower subject is `partial` (R2); so is one addressed to
+only some of the control's audiences (R3). A `none` on a statute is a gap in that instrument,
+not in the jurisdiction's law (R4).
+
 `version` for each framework **must** match the pinned value in
 [`data/source-manifest.yaml`](data/source-manifest.yaml). Changing a pinned version is a
 maintainer decision tied to a changelog entry (see [GOVERNANCE.md](GOVERNANCE.md)).
@@ -63,5 +70,20 @@ python scripts/build_tables.py            # regenerate docs/ outputs to include 
 Open a pull request (the template prompts for the rationale and reviewer). CI re-runs the
 tests, `--check`, and a dry-run build of every output; merge is blocked until all are clean
 and a maintainer has reviewed the rationale on each changed mapping.
+
+## Second review
+
+Every signed-off mapping so far has a single reviewer, the maintainer. An independent second
+review by someone with management-system standards, audit or legal experience is the most
+valuable contribution you can make. To give one:
+
+1. Pick mappings in an instrument you know (the gap view in [docs/gaps.md](docs/gaps.md) is a
+   good starting point).
+2. Open a pull request that either adds `second_reviewer: "<your name>"` to mappings you agree
+   with, or changes the relationship, confidence or rationale where you don't. A second reviewer
+   must not be the mapping's first `reviewer`.
+3. Say in the pull request what you checked the mapping against (the edition and clause).
+
+Second-review counts are reported in [docs/coverage.md](docs/coverage.md#review-status).
 
 Contributors are credited in releases and in the citation metadata.

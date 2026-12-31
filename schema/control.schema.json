@@ -95,6 +95,11 @@
         "reviewer": {
           "type": "string",
           "minLength": 1
+        },
+        "second_reviewer": {
+          "type": "string",
+          "minLength": 1,
+          "description": "An independent second reviewer (standards, audit or legal experience), not the first reviewer. Optional; counted in docs/coverage.md."
         }
       },
       "allOf": [

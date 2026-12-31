@@ -51,12 +51,15 @@ The three anchor frameworks (ISO/IEC 42001, NIST AI RMF, EU AI Act) are **requir
 every control (FR1). Six further frameworks attach *optionally* to the Master Control Set
 without disturbing the anchor mappings, each across all 28 controls:
 
-- **ISO/IEC 27001:2022**, **SOC 2 (Trust Services Criteria)**, and **COBIT 2019** — strong on
-  governance, lifecycle, security, monitoring, and vendor management; `none` on AI-specific
-  concerns (bias, transparency, human oversight, GPAI). All three independently fill the
+- **ISO/IEC 27001:2022**, **SOC 2 (Trust Services Criteria)**, and **COBIT 2019** — COBIT and
+  SOC 2 are strong on governance, monitoring and vendor management; ISO/IEC 27001 is mostly
+  `partial`, because most of its requirements are confined to information security (scope
+  rule R2). All three are `none` on AI-specific concerns (bias, transparency, human oversight,
+  GPAI). All three independently fill the
   security gap where ISO/IEC 42001 defers out (`MC-D6-03`: 42001 `none` → `superset` in each).
-- **ISO/IEC 27701** — privacy-only; `superset` on the privacy control and `none` almost
-  everywhere else.
+- **ISO/IEC 27701** — privacy-only; `superset` on the privacy control, `partial` where its
+  privacy controls touch another control (supplier contracts, incidents, impact assessment),
+  and `none` on most others.
 - **Korea AI Basic Act** (Act No. 20676, in force 22 Jan 2026) — the first non-EU/US statute.
   It is strong on synthetic-content labelling, human oversight and high-impact risk management,
   and `none` on data quality, bias, privacy and security, which it leaves to other Korean law.
@@ -72,6 +75,12 @@ without disturbing the anchor mappings, each across all 28 controls:
 Their coverage shape (see [`docs/coverage.md`](docs/coverage.md): anchors 61–64% strong vs.
 the others 4–32%) is itself the analytical point — a security/governance/privacy framework
 is not an AI-governance framework. The same mechanism extends to further frameworks.
+
+For the statutes, a `none` or `partial` is a gap in that **instrument**, not in the
+jurisdiction's law: personal data, for instance, sits in Korea's PIPA and the Colorado Privacy
+Act, which are not mapped. The scope rules behind every rating are in
+[`docs/methodology.md`](docs/methodology.md#rating-rules-for-scope), and the adjacent law for
+each statute is listed in [`docs/coverage.md`](docs/coverage.md#reading-gaps-in-legal-instruments).
 
 Each mapping records the **nature** of correspondence — `full` / `partial` / `superset`
 / `subset` / `none` — plus a rationale, confidence, and reviewer. The `none` flags are

@@ -46,8 +46,7 @@ mappings:
     relationship: partial
     confidence: medium
     rationale: >
-      ISO/IEC 27001 A.5.1 establishes information-security policies; the same management-
-      system pattern underpins an AI policy, though the governed subject differs.
+      ISO/IEC 27001 A.5.1 establishes information-security policies; the same management-system pattern underpins an AI policy, though the governed subject differs.
     reviewer: "Vinod Dhiman"
   - framework: SOC-2
     version: "2017"

@@ -17,7 +17,8 @@ This document describes how the project is run and how decisions are made.
 Every change to a mapping must include:
 
 1. A **rationale** explaining the correspondence.
-2. A named **reviewer**.
+2. A named **reviewer**. An independent `second_reviewer` is optional but encouraged; see
+   [CONTRIBUTING.md](CONTRIBUTING.md#second-review).
 3. A **relationship type** (`full` / `partial` / `superset` / `subset` / `none`) and a
    **confidence** level.
 
