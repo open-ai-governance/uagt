@@ -82,7 +82,7 @@ Scope can be limited in three different ways, and each is treated differently.
 **R1. Applicability does not lower a rating.** Every instrument reaches a defined class of
 systems or organisations: the EU AI Act's high-risk systems and general-purpose AI models,
 the Korean Act's high-impact and high-compute AI, Colorado's covered ADMT in consequential
-decisions, or the scope an organisation sets for an ISO management system. A mapping is
+decisions, China's generative AI services offered to the public, or the scope an organisation sets for an ISO management system. A mapping is
 rated on what the provision requires of the systems it does reach. Whether a particular
 system is reached is an applicability question; it is recorded once per framework in the
 source manifest (`applicability`) and repeated in [coverage.md](coverage.md), not in each

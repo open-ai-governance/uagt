@@ -17,21 +17,22 @@ How each framework covers the 28 Master Controls. **Strong** = `full` + `superse
 | ISO/IEC 27701 | 0 | 1 | 9 | 0 | 18 | 0 | 4% |
 | Korea AI Basic Act | 3 | 0 | 16 | 0 | 9 | 0 | 11% |
 | Colorado ADMT Act | 1 | 0 | 11 | 0 | 17 | 0 | 4% |
+| China GenAI Measures | 1 | 0 | 18 | 0 | 9 | 0 | 4% |
 
 ## Coverage by domain × framework
 
 Each cell: **strong-coverage controls / total controls** in that domain (strong = full or superset).
 
-| Domain | ISO/IEC 42001 | NIST AI RMF | EU AI Act | ISO/IEC 27001 | SOC 2 (TSC) | COBIT 2019 | ISO/IEC 27701 | Korea AI Basic Act | Colorado ADMT Act |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D1 — Accountability & organisational governance | 3/4 | 4/4 | 0/4 | 0/4 | 1/4 | 3/4 | 0/4 | 0/4 | 0/4 |
-| D2 — Risk & impact assessment | 2/3 | 2/3 | 2/3 | 0/3 | 0/3 | 1/3 | 0/3 | 1/3 | 0/3 |
-| D3 — Data governance & quality | 2/4 | 2/4 | 3/4 | 0/4 | 0/4 | 0/4 | 1/4 | 0/4 | 0/4 |
-| D4 — Transparency, documentation & records | 3/4 | 1/4 | 3/4 | 1/4 | 0/4 | 0/4 | 0/4 | 1/4 | 0/4 |
-| D5 — Human oversight & autonomy | 0/2 | 1/2 | 2/2 | 0/2 | 0/2 | 0/2 | 0/2 | 1/2 | 0/2 |
-| D6 — Robustness, accuracy & security | 2/5 | 4/5 | 3/5 | 1/5 | 1/5 | 1/5 | 0/5 | 0/5 | 0/5 |
-| D7 — Lifecycle monitoring & post-market surveillance | 3/3 | 2/3 | 2/3 | 0/3 | 1/3 | 3/3 | 0/3 | 0/3 | 0/3 |
-| D8 — Value-chain, third-party & GPAI governance | 2/3 | 2/3 | 2/3 | 0/3 | 1/3 | 1/3 | 0/3 | 0/3 | 1/3 |
+| Domain | ISO/IEC 42001 | NIST AI RMF | EU AI Act | ISO/IEC 27001 | SOC 2 (TSC) | COBIT 2019 | ISO/IEC 27701 | Korea AI Basic Act | Colorado ADMT Act | China GenAI Measures |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| D1 — Accountability & organisational governance | 3/4 | 4/4 | 0/4 | 0/4 | 1/4 | 3/4 | 0/4 | 0/4 | 0/4 | 0/4 |
+| D2 — Risk & impact assessment | 2/3 | 2/3 | 2/3 | 0/3 | 0/3 | 1/3 | 0/3 | 1/3 | 0/3 | 0/3 |
+| D3 — Data governance & quality | 2/4 | 2/4 | 3/4 | 0/4 | 0/4 | 0/4 | 1/4 | 0/4 | 0/4 | 0/4 |
+| D4 — Transparency, documentation & records | 3/4 | 1/4 | 3/4 | 1/4 | 0/4 | 0/4 | 0/4 | 1/4 | 0/4 | 1/4 |
+| D5 — Human oversight & autonomy | 0/2 | 1/2 | 2/2 | 0/2 | 0/2 | 0/2 | 0/2 | 1/2 | 0/2 | 0/2 |
+| D6 — Robustness, accuracy & security | 2/5 | 4/5 | 3/5 | 1/5 | 1/5 | 1/5 | 0/5 | 0/5 | 0/5 | 0/5 |
+| D7 — Lifecycle monitoring & post-market surveillance | 3/3 | 2/3 | 2/3 | 0/3 | 1/3 | 3/3 | 0/3 | 0/3 | 0/3 | 0/3 |
+| D8 — Value-chain, third-party & GPAI governance | 2/3 | 2/3 | 2/3 | 0/3 | 1/3 | 1/3 | 0/3 | 0/3 | 1/3 | 0/3 |
 
 ## Reading gaps in legal instruments
 
@@ -42,10 +43,11 @@ Each legal framework here is one instrument. A `none` or `partial` rating means 
 | EU AI Act | Providers, deployers, importers and distributors of AI systems placed on the EU market or whose output is used in the EU (Art.2). Most mapped obligations apply to high-risk AI systems (Art.6, Annexes I and III); Art.50 applies to certain AI systems and Arts.53-55 to general-purpose AI models. | Regulation (EU) 2016/679 (GDPR): personal data processed by AI systems<br>Union harmonisation legislation listed in Annex I: product safety for AI in regulated products |
 | Korea AI Basic Act | AI business operators (developers and providers) serving the Korean market. Most mapped duties apply to high-impact AI (Arts.33-35); Art.31 applies to generative and high-impact AI, and Art.32 to systems above the compute threshold in Enforcement Decree Art.24. | Personal Information Protection Act (PIPA): personal data processed by AI systems |
 | Colorado ADMT Act | Developers and deployers of covered automated decision-making technology used to make, or materially influence, consequential decisions about Colorado consumers (6-1-1701). | Colorado Privacy Act (C.R.S. 6-1-1301 et seq.): personal data, including access and correction (6-1-1306)<br>Colorado anti-discrimination laws: the substantive duty not to discriminate, enforced in actions under 6-1-1707 |
+| China GenAI Measures | Providers of generative AI services offered to the public in mainland China, including through an API (GenAI Art.2); development or use without such a service is excluded (GenAI Art.2 para.3). The labelling duties reach providers under the Algorithmic Recommendation, Deep Synthesis or Interim Measures rules, and also content-dissemination platforms, app stores and users (Labeling Arts.2, 6, 7 and 10). The security assessment and algorithm filing in GenAI Art.17 apply only to services with public-opinion attributes or social-mobilisation capacity. | Personal Information Protection Law: personal information, including personal-information impact assessment (Art.55)<br>Cybersecurity Law and Data Security Law: network and data security (parent laws under GenAI Art.1)<br>Network Data Security Management Regulations (State Council Order No. 790): training-data security duties (Art.19)<br>Deep Synthesis Provisions and Algorithmic Recommendation Provisions, including algorithm filing<br>Security-assessment rules for services with public-opinion attributes, and the AI ethics review measures |
 
 ## Review status
 
-Of 255 mappings, 215 are signed off by a first reviewer and 40 are `PENDING REVIEW` (a release cannot be tagged while any remain). **0** have an independent second review.
+Of 283 mappings, 215 are signed off by a first reviewer and 68 are `PENDING REVIEW` (a release cannot be tagged while any remain). **0** have an independent second review.
 
 | First reviewer | Mappings |
 | --- | ---: |
